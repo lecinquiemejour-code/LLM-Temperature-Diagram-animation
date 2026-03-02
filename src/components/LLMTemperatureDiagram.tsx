@@ -1,3 +1,8 @@
+/**
+ * @license
+ * SPDX-License-Identifier: GPL-3.0
+ */
+
 import React, { useState, useEffect } from 'react';
 
 const LLMTemperatureDiagram = () => {
