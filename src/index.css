@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+    width: 100%;
+  }
+
+  input[type="range"]:focus {
+    outline: none;
+  }
+
+  /* Thumb */
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    background-color: #0d9488; /* teal-600 */
+    border-radius: 9999px;
+    border: 2px solid #ffffff;
+    margin-top: -6px;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  }
+
+  input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    background-color: #0d9488; /* teal-600 */
+    border-radius: 9999px;
+    border: 2px solid #ffffff;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  }
+
+  /* Track */
+  input[type="range"]::-webkit-slider-runnable-track {
+    background-color: #e5e7eb; /* gray-200 */
+    border-radius: 9999px;
+    height: 4px;
+  }
+
+  input[type="range"]::-moz-range-track {
+    background-color: #e5e7eb; /* gray-200 */
+    border-radius: 9999px;
+    height: 4px;
+  }
+}

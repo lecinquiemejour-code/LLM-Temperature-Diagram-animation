@@ -1,0 +1,5 @@
+{
+  "name": "LLM Temperature Diagram animation",
+  "description": "A visualization of how temperature affects word selection in a language model.",
+  "requestFramePermissions": []
+}
